@@ -1,21 +1,12 @@
-# Olist e-commerce: sales and delivery (SQL)
+# Olist: sales and late deliveries, in SQL
 
-**Business question:** What sells, and how much does late delivery hurt satisfaction?
+Joins, CTEs and window functions on the Brazilian marketplace data from 2017-2018.
 
-**Tools:** SQL (SQLite), Python
+What came out of it:
 
-## Key findings
-- Health & beauty, watches & gifts and bed/bath are the top categories (25.8% of revenue).
-- 93% of orders arrive on time and average 4.29 stars; more than 7 days late averages 1.70.
+- Health & beauty, watches & gifts and bed/bath bring 25.8% of revenue.
+- 93% of orders arrive on time and average 4.29 stars. More than 7 days late, the average is 1.70.
+- MA, CE, BA and RJ have the highest share of late orders.
 - Only 3% of customers bought more than once.
 
-## Recommendation
-Prioritise delivery in the states with most delays (MA, CE, BA, RJ) and warn customers early when an order will be late.
-
-## Limitations
-Public data from 2017-2018; review scores are associated with delays, which does not prove causation.
-
-## How to run
-1. Download the data from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) into `data/`.
-2. `pip install pandas numpy matplotlib seaborn scikit-learn xgboost jupyter`
-3. Open `olist_analisis.ipynb` and run all cells.
+Download the CSV files from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) into `data/` and run `olist_analisis.ipynb`. It builds a local SQLite database the first time (pandas, matplotlib, seaborn).
